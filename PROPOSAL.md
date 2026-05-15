@@ -42,4 +42,4 @@ More roles, like:
 - Customer Service - help the users of products, scrape user reviews, and reply
 - Hallucination Control/Observer/Firefighter: Supervise the models, make sure data matches the decision, and report system-wide failure directly to the User as an outsider.
 
-Very likely, Phase 1 is already too much work. In such a case, I can move the self-evolution part (HR and CIO) to the final submission.
+Very likely, Phase 1 is already too much work. In such a case, I can move the self-evolution part (HR and CIO) to the final submission. But if I have time to go even crazier, I could deploy _local models_ so they can actually _fine-tune themselves_ using the latest tech scraped from the Web!
