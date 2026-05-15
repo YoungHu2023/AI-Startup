@@ -2,7 +2,7 @@
 
 ## One sentence description
 
-This is an extremely experimental project aiming at constructing a team of self-evolving LLMs to recursively research/develop/deploy/maintain software that has real-life productivity on its own.
+This is an extremely experimental project aiming at constructing a team of self-evolving LLMs to recursively research/develop/deploy/maintain software that has real-life productivity, on its own.
 
 ## Past project reference
 
