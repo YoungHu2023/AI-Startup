@@ -1,0 +1,4 @@
+{
+  "source": "../../configs/budgets.json",
+  "policy": "BudgetGuard checks soft and hard token/cost thresholds per role before release."
+}

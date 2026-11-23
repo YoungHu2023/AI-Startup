@@ -1,0 +1,1 @@
+{"type":"object","required":["ux_spec","routes_and_states","handoff_envelope"]}

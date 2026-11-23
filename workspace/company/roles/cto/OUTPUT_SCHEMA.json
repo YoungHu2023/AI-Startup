@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "required": [
+    "technical_direction",
+    "stack_decisions",
+    "engineering_guardrails",
+    "risks",
+    "handoff_envelope"
+  ],
+  "properties": {
+    "technical_direction": {
+      "type": "string"
+    },
+    "stack_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "decision", "reason"],
+        "properties": {
+          "id": { "type": "string" },
+          "decision": { "type": "string" },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "engineering_guardrails": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "risks": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "handoff_envelope": {
+      "type": "object"
+    }
+  }
+}

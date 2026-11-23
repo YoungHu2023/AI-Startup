@@ -1,0 +1,16 @@
+{
+  "id": "py_cli_hello_world",
+  "title": "Python CLI hello world",
+  "request": "Build a tiny Python CLI that prints hello world.",
+  "expected_artifacts": [
+    "brief/product_brief.md",
+    "design/architecture.md",
+    "delivery/task_graph.json",
+    "implementation/generated_hello_cli/pyproject.toml",
+    "implementation/generated_hello_cli/src/hello_cli/cli.py",
+    "release/ceo_status.md",
+    "release/release_gate.json"
+  ],
+  "required_tests": ["python -m pytest"],
+  "grader": "artifact_presence"
+}

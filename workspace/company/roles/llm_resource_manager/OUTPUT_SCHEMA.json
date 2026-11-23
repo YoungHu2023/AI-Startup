@@ -1,0 +1,1 @@
+{"type":"object","required":["model_roster","prompt_change_proposals","eval_results","handoff_envelope"]}

@@ -1,0 +1,59 @@
+{
+  "type": "object",
+  "required": [
+    "frontend_notes",
+    "diff_summary",
+    "test_results",
+    "browser_review",
+    "api_contract_notes",
+    "blocking_issues",
+    "handoff_envelope"
+  ],
+  "properties": {
+    "frontend_notes": {
+      "type": "string"
+    },
+    "diff_summary": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "test_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["command", "status", "summary"],
+        "properties": {
+          "command": { "type": "string" },
+          "status": { "type": "string", "enum": ["passed", "failed", "not_run"] },
+          "summary": { "type": "string" }
+        }
+      }
+    },
+    "browser_review": {
+      "type": "object",
+      "required": ["checked", "console_errors", "visual_findings"],
+      "properties": {
+        "checked": { "type": "array", "items": { "type": "string" } },
+        "console_errors": { "type": "array", "items": { "type": "string" } },
+        "visual_findings": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "api_contract_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blocking_issues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "handoff_envelope": {
+      "type": "object"
+    }
+  }
+}

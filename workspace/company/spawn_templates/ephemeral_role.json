@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "role_type": "ephemeral",
+  "requires_delivery_manager_owner": true,
+  "requires_scope": ["objective", "allowed_files", "turn_limit", "budget_limit", "expected_artifact"]
+}

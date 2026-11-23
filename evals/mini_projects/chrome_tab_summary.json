@@ -1,0 +1,14 @@
+{
+  "id": "chrome_tab_summary",
+  "title": "Chrome tab summary extension",
+  "request": "Build a Chrome extension that summarizes the current tab title in a popup.",
+  "expected_artifacts": [
+    "implementation/generated_build_a_chrome_extension/manifest.json",
+    "implementation/generated_build_a_chrome_extension/popup.html",
+    "implementation/generated_build_a_chrome_extension/popup.js",
+    "release/ceo_status.md",
+    "release/release_gate.json"
+  ],
+  "required_tests": ["npm run build"],
+  "grader": "artifact_presence"
+}

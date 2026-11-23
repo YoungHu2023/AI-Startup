@@ -1,0 +1,13 @@
+{
+  "id": "fastapi_crud_basic",
+  "title": "FastAPI CRUD endpoint",
+  "request": "Build a FastAPI CRUD endpoint with list and add operations.",
+  "expected_artifacts": [
+    "implementation/generated_fastapi_api/main.py",
+    "implementation/generated_fastapi_api/pyproject.toml",
+    "release/ceo_status.md",
+    "release/release_gate.json"
+  ],
+  "required_tests": ["python -m pytest"],
+  "grader": "artifact_presence"
+}

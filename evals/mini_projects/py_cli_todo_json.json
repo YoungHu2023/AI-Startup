@@ -1,0 +1,19 @@
+{
+  "id": "py_cli_todo_json",
+  "title": "Python JSON todo CLI",
+  "request": "Build a tiny Python CLI that stores todo items in a JSON file.",
+  "expected_artifacts": [
+    "brief/product_brief.md",
+    "design/architecture.md",
+    "delivery/task_graph.json",
+    "implementation/generated_todo_cli/pyproject.toml",
+    "implementation/generated_todo_cli/src/todo_cli/cli.py",
+    "implementation/generated_todo_cli/tests/test_todo_cli.py",
+    "release/ceo_status.md",
+    "release/release_gate.json",
+    "traces/events.jsonl",
+    "traces/budget_status.json"
+  ],
+  "required_tests": ["python -m pytest"],
+  "grader": "artifact_presence"
+}

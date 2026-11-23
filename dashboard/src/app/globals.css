@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+}
+
+:root {
+  --background: oklch(0.985 0.004 247);
+  --foreground: oklch(0.17 0.01 255);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.17 0.01 255);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.17 0.01 255);
+  --primary: oklch(0.48 0.14 252);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.94 0.01 250);
+  --secondary-foreground: oklch(0.22 0.015 255);
+  --muted: oklch(0.95 0.008 250);
+  --muted-foreground: oklch(0.48 0.018 255);
+  --accent: oklch(0.93 0.025 190);
+  --accent-foreground: oklch(0.18 0.02 220);
+  --destructive: oklch(0.58 0.2 27);
+  --border: oklch(0.9 0.012 250);
+  --input: oklch(0.89 0.012 250);
+  --ring: oklch(0.62 0.12 252);
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: oklch(0.16 0.012 255);
+  --foreground: oklch(0.96 0.004 250);
+  --card: oklch(0.21 0.014 255);
+  --card-foreground: oklch(0.96 0.004 250);
+  --popover: oklch(0.21 0.014 255);
+  --popover-foreground: oklch(0.96 0.004 250);
+  --primary: oklch(0.68 0.13 252);
+  --primary-foreground: oklch(0.12 0.012 255);
+  --secondary: oklch(0.28 0.018 255);
+  --secondary-foreground: oklch(0.96 0.004 250);
+  --muted: oklch(0.26 0.014 255);
+  --muted-foreground: oklch(0.72 0.018 250);
+  --accent: oklch(0.3 0.04 190);
+  --accent-foreground: oklch(0.95 0.01 190);
+  --destructive: oklch(0.67 0.18 25);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.68 0.13 252);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/40;
+  }
+
+  html,
+  body {
+    @apply min-h-full bg-background text-foreground;
+  }
+
+  body {
+    background:
+      radial-gradient(circle at top left, color-mix(in oklch, var(--primary) 11%, transparent), transparent 34rem),
+      linear-gradient(180deg, color-mix(in oklch, var(--muted) 55%, transparent), var(--background) 18rem);
+  }
+}
+
+@layer components {
+  .agent-run-button {
+    box-shadow:
+      0 0 0 1px color-mix(in oklch, var(--primary) 70%, transparent),
+      0 0 24px color-mix(in oklch, var(--primary) 34%, transparent);
+  }
+
+  .agent-run-button::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    z-index: 0;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in oklch, var(--accent) 76%, white),
+      color-mix(in oklch, var(--primary) 82%, white),
+      transparent
+    );
+    animation: agent-button-light 1.35s linear infinite;
+  }
+
+  .agent-run-button::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    z-index: 0;
+    border-radius: calc(var(--radius-md) - 1px);
+    background: color-mix(in oklch, var(--primary) 82%, black);
+  }
+
+  .agent-run-button > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  @keyframes agent-button-light {
+    from {
+      transform: translateX(-92%);
+    }
+    to {
+      transform: translateX(92%);
+    }
+  }
+}

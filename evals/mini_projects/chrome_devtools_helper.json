@@ -1,0 +1,14 @@
+{
+  "id": "chrome_devtools_helper",
+  "title": "Chrome developer helper extension",
+  "request": "Build a Chrome extension that injects a developer helper panel into documentation pages.",
+  "expected_artifacts": [
+    "implementation/generated_build_a_chrome_extension/manifest.json",
+    "implementation/generated_build_a_chrome_extension/content.js",
+    "implementation/generated_build_a_chrome_extension/README.md",
+    "release/ceo_status.md",
+    "release/release_gate.json"
+  ],
+  "required_tests": ["npm run build"],
+  "grader": "artifact_presence"
+}

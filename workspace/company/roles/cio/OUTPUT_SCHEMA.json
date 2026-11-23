@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "required": [
+    "operating_review",
+    "internal_projects",
+    "coordination_findings",
+    "blocking_issues",
+    "handoff_envelope"
+  ],
+  "properties": {
+    "operating_review": {
+      "type": "string"
+    },
+    "internal_projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "owner", "trigger", "proposal"],
+        "properties": {
+          "id": { "type": "string" },
+          "owner": { "type": "string" },
+          "trigger": { "type": "string" },
+          "proposal": { "type": "string" }
+        }
+      }
+    },
+    "coordination_findings": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "blocking_issues": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "handoff_envelope": {
+      "type": "object"
+    }
+  }
+}

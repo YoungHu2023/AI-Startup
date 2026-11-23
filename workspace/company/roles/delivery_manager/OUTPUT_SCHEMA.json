@@ -1,0 +1,1 @@
+{"type":"object","required":["task_graph","run_log","handoff_notes","handoff_envelope"]}

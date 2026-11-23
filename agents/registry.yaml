@@ -1,0 +1,80 @@
+ceo_interface:
+  prompt_path: workspace/company/roles/ceo_interface/SYSTEM.md
+  tools: [write_artifact, read_artifacts]
+  skills: [requirements-to-acceptance, release-report]
+  model: api-gpt-oss-120b
+cto:
+  prompt_path: workspace/company/roles/cto/SYSTEM.md
+  tools: [read_artifacts, write_artifact, approve_technical_direction]
+  skills: [architecture-review, requirements-to-acceptance]
+  model: api-gpt-oss-120b
+chief_architect:
+  prompt_path: workspace/company/roles/chief_architect/SYSTEM.md
+  tools: [read_artifacts, write_artifact]
+  skills: [architecture-review]
+  model: api-gpt-oss-120b
+delivery_manager:
+  prompt_path: workspace/company/roles/delivery_manager/SYSTEM.md
+  tools: [read_artifacts, write_artifact, run_workflow]
+  skills: [prompt-improvement]
+  model: api-gpt-oss-120b
+research_engineer:
+  prompt_path: workspace/company/roles/research_engineer/SYSTEM.md
+  tools: [repo_lookup, write_artifact]
+  skills: [github-research]
+  model: api-gpt-oss-120b
+product_designer:
+  prompt_path: workspace/company/roles/product_designer/SYSTEM.md
+  tools: [read_artifacts, write_artifact]
+  skills: [requirements-to-acceptance]
+  model: api-gpt-oss-120b
+ui_designer:
+  prompt_path: workspace/company/roles/ui_designer/SYSTEM.md
+  tools: [read_artifacts, write_artifact, browser_preview]
+  skills: [requirements-to-acceptance, implementation]
+  model: api-gpt-oss-120b
+frontend_engineer:
+  prompt_path: workspace/company/roles/frontend_engineer/SYSTEM.md
+  tools: [read_repo, read_artifacts, apply_patch, run_command, browser_preview]
+  skills: [implementation, test-harness]
+  model: api-gpt-oss-120b
+backend_engineer:
+  prompt_path: workspace/company/roles/backend_engineer/SYSTEM.md
+  tools: [read_repo, read_artifacts, apply_patch, run_command]
+  skills: [implementation, test-harness]
+  model: api-gpt-oss-120b
+data_integration_engineer:
+  prompt_path: workspace/company/roles/data_integration_engineer/SYSTEM.md
+  tools: [read_repo, apply_patch, run_command]
+  skills: [implementation, test-harness]
+  model: api-gpt-oss-120b
+qa_verification:
+  prompt_path: workspace/company/roles/qa_verification/SYSTEM.md
+  tools: [read_repo, run_tests, write_artifact]
+  skills: [test-harness, release-report]
+  model: api-gpt-oss-120b
+security_safety:
+  prompt_path: workspace/company/roles/security_safety/SYSTEM.md
+  tools: [read_repo, read_artifacts, request_approval]
+  skills: [security-review]
+  model: api-gpt-oss-120b
+evaluator:
+  prompt_path: workspace/company/roles/evaluator/SYSTEM.md
+  tools: [read_artifacts, read_traces, write_artifact]
+  skills: [architecture-review, release-report]
+  model: api-gpt-oss-120b
+llm_resource_manager:
+  prompt_path: workspace/company/roles/llm_resource_manager/SYSTEM.md
+  tools: [read_traces, check_budget_status, write_artifact]
+  skills: [prompt-improvement]
+  model: api-gpt-oss-120b
+cio:
+  prompt_path: workspace/company/roles/cio/SYSTEM.md
+  tools: [read_logs, read_evals, read_artifacts, write_artifact]
+  skills: [prompt-improvement, architecture-review]
+  model: api-gpt-oss-120b
+internal_improvement:
+  prompt_path: workspace/company/roles/internal_improvement/SYSTEM.md
+  tools: [read_logs, read_evals, write_artifact]
+  skills: [prompt-improvement, github-research]
+  model: api-gpt-oss-120b

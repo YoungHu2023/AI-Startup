@@ -1,0 +1,19 @@
+{
+  "id": "chrome_content_highlighter",
+  "title": "Chrome content highlighter extension",
+  "request": "Build a Chrome extension that highlights unread GitHub notification counts.",
+  "expected_artifacts": [
+    "brief/product_brief.md",
+    "design/architecture.md",
+    "delivery/task_graph.json",
+    "implementation/generated_build_a_chrome_extension/manifest.json",
+    "implementation/generated_build_a_chrome_extension/content.js",
+    "implementation/generated_build_a_chrome_extension/popup.html",
+    "release/ceo_status.md",
+    "release/release_gate.json",
+    "traces/events.jsonl",
+    "traces/budget_status.json"
+  ],
+  "required_tests": ["npm run build"],
+  "grader": "artifact_presence"
+}

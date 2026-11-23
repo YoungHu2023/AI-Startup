@@ -1,0 +1,14 @@
+{
+  "id": "react_fastapi_todo",
+  "title": "React + FastAPI todo app",
+  "request": "Build a React + FastAPI todo app with a small list view.",
+  "expected_artifacts": [
+    "implementation/backend/main.py",
+    "implementation/frontend/package.json",
+    "implementation/frontend/src/App.tsx",
+    "release/ceo_status.md",
+    "release/release_gate.json"
+  ],
+  "required_tests": ["python -m pytest", "npm run build"],
+  "grader": "artifact_presence"
+}

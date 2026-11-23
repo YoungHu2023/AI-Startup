@@ -1,0 +1,14 @@
+{
+  "id": "chrome_options_storage",
+  "title": "Chrome options storage extension",
+  "request": "Build a Chrome extension with an options page for saving highlight colors.",
+  "expected_artifacts": [
+    "implementation/generated_build_a_chrome_extension/manifest.json",
+    "implementation/generated_build_a_chrome_extension/options.html",
+    "implementation/generated_build_a_chrome_extension/options.js",
+    "release/ceo_status.md",
+    "release/release_gate.json"
+  ],
+  "required_tests": ["npm run build"],
+  "grader": "artifact_presence"
+}

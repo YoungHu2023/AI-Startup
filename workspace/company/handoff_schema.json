@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Handoff Envelope",
+  "type": "object",
+  "required": ["schema_version", "sender", "recipient", "project_id", "task_id", "status"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "sender": {"type": "string"},
+    "recipient": {"type": "string"},
+    "project_id": {"type": "string"},
+    "task_id": {"type": "string"},
+    "status": {"enum": ["queued", "running", "blocked", "complete", "failed"]},
+    "artifact_refs": {"type": "array", "items": {"type": "string"}},
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "summary"],
+        "properties": {
+          "id": {"type": "string"},
+          "summary": {"type": "string"},
+          "confidence": {"enum": ["low", "medium", "high"]},
+          "source_refs": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "open_questions": {"type": "array", "items": {"type": "string"}},
+    "blocking_issues": {"type": "array", "items": {"type": "string"}},
+    "assumptions": {"type": "array", "items": {"type": "string"}},
+    "next_recommended_tasks": {"type": "array", "items": {"type": "string"}}
+  }
+}

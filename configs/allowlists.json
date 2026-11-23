@@ -1,0 +1,28 @@
+{
+  "commands": [
+    ["python", "-m", "pytest"],
+    ["python", "-m", "unittest"],
+    ["python", "-m", "compileall"],
+    ["python", "-m", "venv"],
+    ["python", "-m", "pip", "install"],
+    ["git", "status"],
+    ["git", "diff"],
+    ["git", "init"],
+    ["git", "add"],
+    ["git", "commit"],
+    ["npm", "install"],
+    ["npm", "test"],
+    ["npm", "run", "test"],
+    ["node", "--check"],
+    ["node", "--test"],
+    ["npm", "run", "build"]
+  ],
+  "dashboard_origins": [
+    "http://127.0.0.1:3000",
+    "http://localhost:3000"
+  ],
+  "network": {
+    "research_read_only": true,
+    "dependency_install_requires_approval": true
+  }
+}

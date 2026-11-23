@@ -1,0 +1,70 @@
+{
+  "type": "object",
+  "required": [
+    "backend_notes",
+    "api_contract",
+    "diff_summary",
+    "test_results",
+    "data_persistence_notes",
+    "security_notes",
+    "blocking_issues",
+    "handoff_envelope"
+  ],
+  "properties": {
+    "backend_notes": {
+      "type": "string"
+    },
+    "api_contract": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["surface", "request", "response", "side_effects"],
+        "properties": {
+          "surface": { "type": "string" },
+          "request": { "type": "string" },
+          "response": { "type": "string" },
+          "side_effects": { "type": "string" }
+        }
+      }
+    },
+    "diff_summary": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "test_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["command", "status", "summary"],
+        "properties": {
+          "command": { "type": "string" },
+          "status": { "type": "string", "enum": ["passed", "failed", "not_run"] },
+          "summary": { "type": "string" }
+        }
+      }
+    },
+    "data_persistence_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "security_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blocking_issues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "handoff_envelope": {
+      "type": "object"
+    }
+  }
+}

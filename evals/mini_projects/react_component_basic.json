@@ -1,0 +1,13 @@
+{
+  "id": "react_component_basic",
+  "title": "React component",
+  "request": "Create a small React component with a button and status indicator.",
+  "expected_artifacts": [
+    "implementation/generated_react_component/package.json",
+    "implementation/generated_react_component/src/App.tsx",
+    "release/ceo_status.md",
+    "release/release_gate.json"
+  ],
+  "required_tests": ["npm run build"],
+  "grader": "artifact_presence"
+}

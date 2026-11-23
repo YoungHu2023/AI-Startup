@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-startup"
+version = "0.1.0"
+description = "A local, inspectable multi-agent software-company harness."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "litellm>=1.0",
+  "openai-agents>=0.16.1",
+]
+
+[project.optional-dependencies]
+api = [
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.29",
+]
+dev = [
+  "pytest>=8.2",
+]
+
+[project.scripts]
+llm-startup-demo = "llm_startup.orchestrator:main"
+llm-startup-api = "llm_startup.api.dev:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["llm_startup*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

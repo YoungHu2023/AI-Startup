@@ -1,0 +1,25 @@
+{
+  "global": {
+    "hard_token_ceiling": 100000
+  },
+  "roles": {
+    "default": {
+      "soft_tokens": 20000,
+      "hard_tokens": 40000,
+      "soft_cost_usd": 0.25,
+      "hard_cost_usd": 0.75
+    },
+    "delivery_manager": {
+      "soft_tokens": 30000,
+      "hard_tokens": 60000,
+      "soft_cost_usd": 0.35,
+      "hard_cost_usd": 1.0
+    },
+    "llm_resource_manager": {
+      "soft_tokens": 25000,
+      "hard_tokens": 50000,
+      "soft_cost_usd": 0.3,
+      "hard_cost_usd": 0.8
+    }
+  }
+}
